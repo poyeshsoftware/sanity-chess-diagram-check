@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="512" height="512" viewBox="0 0 512 512">
+<title>Diagram check</title>
+<rect width="512" height="512" rx="96" fill="#10293a"/>
+<path fill="#d7e8ee" d="M66 66h118v118H66zM302 66h118v118H302zM184 184h118v118H184zM66 302h118v118H66z"/>
+<circle cx="345" cy="345" r="127" fill="#10293a"/>
+<circle cx="345" cy="345" r="110" fill="#9ce5c0"/>
+<path d="m283 347 42 39 80-89" fill="none" stroke="#10293a" stroke-linecap="round" stroke-linejoin="round" stroke-width="31"/>
+</svg>

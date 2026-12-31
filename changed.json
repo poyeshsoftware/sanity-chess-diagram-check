@@ -1,0 +1,31 @@
+[
+  {
+    "_id": "lesson-1",
+    "_type": "positionCard",
+    "fen": "6k1/p7/8/8/8/2N5/8/4K3 w - - 0 1",
+    "orientation": "black",
+    "highlights": [
+      "c3",
+      "d5"
+    ],
+    "alt": "White to move. White king e1 and knight d5, black king g8 and pawn a7. Can the knight give check on the marked f6 square?",
+    "reviewed": {
+      "fen": "6k1/p7/8/3N4/8/8/8/4K3 w - - 0 1",
+      "orientation": "white",
+      "highlights": [
+        "d5",
+        "f6"
+      ],
+      "alt": "White to move. White king e1 and knight d5, black king g8 and pawn a7. Can the knight give check on the marked f6 square?"
+    }
+  },
+  {
+    "_id": "lesson-2",
+    "_type": "positionCard",
+    "fen": "8/8/8/8/8/8/8/8 w - - 0 1",
+    "orientation": "north",
+    "highlights": [
+      "i5"
+    ]
+  }
+]
